@@ -1,0 +1,549 @@
+[
+  {
+    "id": "t001",
+    "name": "The Long Static",
+    "kind": "series",
+    "year": 2019,
+    "runtimeMinutes": 42,
+    "maturityRating": "12A",
+    "genres": [
+      "Sci-Fi"
+    ],
+    "synopsis": "A signal engineer discovers her city is rebroadcasting yesterday, one hour at a time.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds0-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds0-backdrop/1600/900",
+    "match": 85,
+    "isNew": true,
+    "trending": true,
+    "seasons": 1
+  },
+  {
+    "id": "t002",
+    "name": "Amber Season",
+    "kind": "movie",
+    "year": 2019,
+    "runtimeMinutes": 93,
+    "maturityRating": "12A",
+    "genres": [
+      "Drama",
+      "Sci-Fi"
+    ],
+    "synopsis": "Three siblings return to their father's orchard the autumn it stops producing fruit.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds1-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds1-backdrop/1600/900",
+    "match": 85,
+    "isNew": false,
+    "trending": true
+  },
+  {
+    "id": "t003",
+    "name": "Nightgauge",
+    "kind": "series",
+    "year": 2025,
+    "runtimeMinutes": 32,
+    "maturityRating": "15",
+    "genres": [
+      "Thriller"
+    ],
+    "synopsis": "A night-shift dispatcher starts routing calls that haven't happened yet.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds2-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds2-backdrop/1600/900",
+    "match": 96,
+    "isNew": true,
+    "trending": false,
+    "seasons": 2
+  },
+  {
+    "id": "t004",
+    "name": "Low Tide Company",
+    "kind": "movie",
+    "year": 2023,
+    "runtimeMinutes": 97,
+    "maturityRating": "12A",
+    "genres": [
+      "Drama",
+      "Documentary"
+    ],
+    "synopsis": "A failing theatre troupe takes one last commission on a sinking coastal pier.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds3-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds3-backdrop/1600/900",
+    "match": 88,
+    "isNew": true,
+    "trending": false
+  },
+  {
+    "id": "t005",
+    "name": "Wire & Salt",
+    "kind": "series",
+    "year": 2024,
+    "runtimeMinutes": 42,
+    "maturityRating": "PG",
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "synopsis": "Two rival smugglers are forced to share a boat, a debt, and a storm.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds4-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds4-backdrop/1600/900",
+    "match": 92,
+    "isNew": false,
+    "trending": false,
+    "seasons": 4,
+    "rank": 10
+  },
+  {
+    "id": "t006",
+    "name": "Hollow Frequencies",
+    "kind": "movie",
+    "year": 2023,
+    "runtimeMinutes": 141,
+    "maturityRating": "18",
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "Inside the last analog radio station still broadcasting to the Arctic circle.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds5-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds5-backdrop/1600/900",
+    "match": 89,
+    "isNew": false,
+    "trending": false
+  },
+  {
+    "id": "t007",
+    "name": "Paper Moths",
+    "kind": "movie",
+    "year": 2022,
+    "runtimeMinutes": 137,
+    "maturityRating": "15",
+    "genres": [
+      "Romance"
+    ],
+    "synopsis": "A letter-sorter and a forger fall in love through mail neither of them sent.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds6-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds6-backdrop/1600/900",
+    "match": 80,
+    "isNew": false,
+    "trending": false
+  },
+  {
+    "id": "t008",
+    "name": "Ninth Circuit",
+    "kind": "series",
+    "year": 2026,
+    "runtimeMinutes": 42,
+    "maturityRating": "12A",
+    "genres": [
+      "Sci-Fi",
+      "Documentary"
+    ],
+    "synopsis": "A maintenance AI keeps a dying space station alive by rationing its own memory.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds7-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds7-backdrop/1600/900",
+    "match": 89,
+    "isNew": false,
+    "trending": false,
+    "seasons": 1
+  },
+  {
+    "id": "t009",
+    "name": "Marrow Road",
+    "kind": "movie",
+    "year": 2022,
+    "runtimeMinutes": 98,
+    "maturityRating": "15",
+    "genres": [
+      "Horror"
+    ],
+    "synopsis": "A trucking route through the Dakotas has a mile that no driver remembers passing.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds8-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds8-backdrop/1600/900",
+    "match": 90,
+    "isNew": true,
+    "trending": false
+  },
+  {
+    "id": "t010",
+    "name": "The Understudy Wins",
+    "kind": "series",
+    "year": 2024,
+    "runtimeMinutes": 28,
+    "maturityRating": "12A",
+    "genres": [
+      "Comedy"
+    ],
+    "synopsis": "A chronic backup actor is mistaken for a Broadway legend and decides to stay mistaken.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds9-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds9-backdrop/1600/900",
+    "match": 79,
+    "isNew": false,
+    "trending": false,
+    "seasons": 1,
+    "rank": 2
+  },
+  {
+    "id": "t011",
+    "name": "Static Bloom",
+    "kind": "movie",
+    "year": 2024,
+    "runtimeMinutes": 101,
+    "maturityRating": "15",
+    "genres": [
+      "Sci-Fi"
+    ],
+    "synopsis": "Botanists find a flower that only grows where old television signals still linger.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds10-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds10-backdrop/1600/900",
+    "match": 90,
+    "isNew": false,
+    "trending": false
+  },
+  {
+    "id": "t012",
+    "name": "Quiet Ledger",
+    "kind": "series",
+    "year": 2023,
+    "runtimeMinutes": 32,
+    "maturityRating": "12A",
+    "genres": [
+      "Thriller"
+    ],
+    "synopsis": "A forensic accountant untangles a family fortune built on a fifty-year-old lie.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds11-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds11-backdrop/1600/900",
+    "match": 95,
+    "isNew": false,
+    "trending": false,
+    "seasons": 4
+  },
+  {
+    "id": "t013",
+    "name": "Copper Season",
+    "kind": "movie",
+    "year": 2022,
+    "runtimeMinutes": 96,
+    "maturityRating": "18",
+    "genres": [
+      "Drama",
+      "Documentary"
+    ],
+    "synopsis": "A retired boxer trains the daughter he never told anyone he had.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds12-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds12-backdrop/1600/900",
+    "match": 93,
+    "isNew": true,
+    "trending": true
+  },
+  {
+    "id": "t014",
+    "name": "The Marginalia",
+    "kind": "series",
+    "year": 2021,
+    "runtimeMinutes": 32,
+    "maturityRating": "15",
+    "genres": [
+      "Drama"
+    ],
+    "synopsis": "A rare-book restorer finds handwritten warnings hidden inside a library's oldest texts.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds13-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds13-backdrop/1600/900",
+    "match": 97,
+    "isNew": true,
+    "trending": false,
+    "seasons": 4,
+    "rank": 3
+  },
+  {
+    "id": "t015",
+    "name": "Faultline Sons",
+    "kind": "movie",
+    "year": 2019,
+    "runtimeMinutes": 131,
+    "maturityRating": "PG",
+    "genres": [
+      "Action",
+      "Romance"
+    ],
+    "synopsis": "Two estranged brothers race to reach their mother's town before the fault gives way.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds14-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds14-backdrop/1600/900",
+    "match": 99,
+    "isNew": false,
+    "trending": false,
+    "rank": 1
+  },
+  {
+    "id": "t016",
+    "name": "Halflight",
+    "kind": "series",
+    "year": 2023,
+    "runtimeMinutes": 48,
+    "maturityRating": "12A",
+    "genres": [
+      "Romance",
+      "Sci-Fi"
+    ],
+    "synopsis": "A lighthouse keeper and a marine biologist share one radio channel and six months of dark.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds15-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds15-backdrop/1600/900",
+    "match": 92,
+    "isNew": true,
+    "trending": false,
+    "seasons": 3,
+    "rank": 9
+  },
+  {
+    "id": "t017",
+    "name": "Vellum",
+    "kind": "movie",
+    "year": 2020,
+    "runtimeMinutes": 143,
+    "maturityRating": "15",
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "The forgers, framers, and chemists behind the world's most convincing art fakes.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds16-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds16-backdrop/1600/900",
+    "match": 98,
+    "isNew": false,
+    "trending": true
+  },
+  {
+    "id": "t018",
+    "name": "The Understory",
+    "kind": "movie",
+    "year": 2021,
+    "runtimeMinutes": 122,
+    "maturityRating": "18",
+    "genres": [
+      "Drama",
+      "Action"
+    ],
+    "synopsis": "A wildfire crew's rookie season becomes a reckoning with what the forest remembers.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds17-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds17-backdrop/1600/900",
+    "match": 78,
+    "isNew": false,
+    "trending": false,
+    "rank": 6
+  },
+  {
+    "id": "t019",
+    "name": "Cathode Requiem",
+    "kind": "series",
+    "year": 2024,
+    "runtimeMinutes": 42,
+    "maturityRating": "12A",
+    "genres": [
+      "Horror"
+    ],
+    "synopsis": "A team decommissioning old cathode-ray televisions finds one that refuses to die.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds18-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds18-backdrop/1600/900",
+    "match": 79,
+    "isNew": true,
+    "trending": false,
+    "seasons": 1
+  },
+  {
+    "id": "t020",
+    "name": "Blue Hour Insurance",
+    "kind": "series",
+    "year": 2026,
+    "runtimeMinutes": 28,
+    "maturityRating": "18",
+    "genres": [
+      "Comedy"
+    ],
+    "synopsis": "Claims adjusters investigate increasingly impossible policy disasters in a small coastal town.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds19-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds19-backdrop/1600/900",
+    "match": 82,
+    "isNew": true,
+    "trending": false,
+    "seasons": 2
+  },
+  {
+    "id": "t021",
+    "name": "The Cartographer's Debt",
+    "kind": "movie",
+    "year": 2025,
+    "runtimeMinutes": 101,
+    "maturityRating": "18",
+    "genres": [
+      "Thriller",
+      "Horror"
+    ],
+    "synopsis": "A mapmaker is hired to chart a border that three governments insist doesn't exist.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds20-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds20-backdrop/1600/900",
+    "match": 84,
+    "isNew": false,
+    "trending": false
+  },
+  {
+    "id": "t022",
+    "name": "Blackout Season",
+    "kind": "series",
+    "year": 2026,
+    "runtimeMinutes": 28,
+    "maturityRating": "12A",
+    "genres": [
+      "Sci-Fi",
+      "Romance"
+    ],
+    "synopsis": "A rolling city-wide blackout resets everyone's short-term memory every night at 9pm.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds21-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds21-backdrop/1600/900",
+    "match": 85,
+    "isNew": true,
+    "trending": true,
+    "seasons": 2,
+    "rank": 7
+  },
+  {
+    "id": "t023",
+    "name": "Ember & Frost",
+    "kind": "movie",
+    "year": 2019,
+    "runtimeMinutes": 92,
+    "maturityRating": "PG",
+    "genres": [
+      "Romance"
+    ],
+    "synopsis": "A wildfire dispatcher and an avalanche forecaster fall for each other over shared radio silence.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds22-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds22-backdrop/1600/900",
+    "match": 85,
+    "isNew": true,
+    "trending": true,
+    "rank": 4
+  },
+  {
+    "id": "t024",
+    "name": "The Last Ushers",
+    "kind": "movie",
+    "year": 2022,
+    "runtimeMinutes": 105,
+    "maturityRating": "15",
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "The final generation of single-screen cinema projectionists, in their own words.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds23-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds23-backdrop/1600/900",
+    "match": 84,
+    "isNew": false,
+    "trending": false,
+    "rank": 5
+  },
+  {
+    "id": "t025",
+    "name": "Split Reel",
+    "kind": "series",
+    "year": 2026,
+    "runtimeMinutes": 48,
+    "maturityRating": "12A",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "synopsis": "A film archivist restores a lost movie one damaged reel at a time, uncovering its true ending.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds24-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds24-backdrop/1600/900",
+    "match": 81,
+    "isNew": true,
+    "trending": false,
+    "seasons": 4
+  },
+  {
+    "id": "t026",
+    "name": "Dead Reckoning Bay",
+    "kind": "movie",
+    "year": 2019,
+    "runtimeMinutes": 131,
+    "maturityRating": "PG",
+    "genres": [
+      "Action",
+      "Documentary"
+    ],
+    "synopsis": "A disgraced navigator is hired to find a ship that officially never sank.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds25-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds25-backdrop/1600/900",
+    "match": 79,
+    "isNew": false,
+    "trending": true
+  },
+  {
+    "id": "t027",
+    "name": "Formaldehyde Sky",
+    "kind": "series",
+    "year": 2022,
+    "runtimeMinutes": 32,
+    "maturityRating": "12A",
+    "genres": [
+      "Horror"
+    ],
+    "synopsis": "A rural taxidermist's newest client wants something preserved that was never alive.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds26-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds26-backdrop/1600/900",
+    "match": 95,
+    "isNew": false,
+    "trending": false,
+    "seasons": 3,
+    "rank": 8
+  },
+  {
+    "id": "t028",
+    "name": "Understated",
+    "kind": "movie",
+    "year": 2020,
+    "runtimeMinutes": 116,
+    "maturityRating": "18",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "synopsis": "A wedding planner is hired to stage a fake wedding to save a family business.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds27-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds27-backdrop/1600/900",
+    "match": 81,
+    "isNew": true,
+    "trending": false
+  },
+  {
+    "id": "t029",
+    "name": "The Rehearsal Room",
+    "kind": "series",
+    "year": 2020,
+    "runtimeMinutes": 32,
+    "maturityRating": "12A",
+    "genres": [
+      "Drama"
+    ],
+    "synopsis": "An understudy orchestra plays every performance a famous quartet is too afraid to give.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds28-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds28-backdrop/1600/900",
+    "match": 91,
+    "isNew": false,
+    "trending": true,
+    "seasons": 4
+  },
+  {
+    "id": "t030",
+    "name": "Signal to Noise",
+    "kind": "movie",
+    "year": 2021,
+    "runtimeMinutes": 112,
+    "maturityRating": "PG",
+    "genres": [
+      "Sci-Fi"
+    ],
+    "synopsis": "A radio astronomer's discarded thesis turns out to have predicted a real signal.",
+    "posterUrl": "https://picsum.photos/seed/astutebuilds29-poster/400/600",
+    "backdropUrl": "https://picsum.photos/seed/astutebuilds29-backdrop/1600/900",
+    "match": 90,
+    "isNew": true,
+    "trending": false
+  }
+]
